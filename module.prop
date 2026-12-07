@@ -4,4 +4,4 @@ version=v1.6.2
 versionCode=28
 author=Contributors
 description=Supports magiskv20.4+/kernelsu/APatch Android 7-16 move certificates
-updateJson=https://pfile.ys1231.cn/modules/MoveCertificate/update.json
+updateJson=https://pfile.ys1231.dpdns.org/modules/MoveCertificate/update.json

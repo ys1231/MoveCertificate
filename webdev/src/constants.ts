@@ -39,7 +39,7 @@ export const CERT_NAME_CACHE_PATH = '/data/adb/modules/MoveCertificate/cert_name
 
 // ==================== 远程 API ====================
 /** 当本地字典匹配不到证书名称时，把证书 base64 内容发到这个接口查询 */
-export const CERT_QUERY_API = 'https://cert.ys1231.cn/query';
+export const CERT_QUERY_API = 'https://cert.ys1231.dpdns.org/query';
 
 // ==================== 证书删除路径汇总 ====================
 /** 删除证书时需要从所有可能的位置清理，保证删干净 */
